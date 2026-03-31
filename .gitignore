@@ -1,0 +1,14 @@
+.env
+.idea/
+.claude/
+test.http
+
+# Build output
+bin/
+dist/
+*.exe
+*.test
+
+# OS
+.DS_Store
+Thumbs.db
